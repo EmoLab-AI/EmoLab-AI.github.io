@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ('index', 'members', 'publications', 'datasets', 'projects', 'gallery', 'lab-coding')
+PAGES = ('index', 'members', 'publications', 'datasets', 'projects', 'competition', 'gallery', 'lab-coding')
 
 
 def read_json(path):
@@ -64,4 +64,15 @@ for path, collection, fields in collections:
         if image and not image.startswith(('https:', 'http:')):
             assert (ROOT / image.lstrip('/')).is_file(), 'Missing image: ' + image
 
-print(f'PASS: seven pages, {len(en)} matching bilingual UI keys, stable filter hooks and translated content with valid images.')
+for competition in read_json('info/competition/competition.json')['competitions']:
+    assert competition.get('translations', {}).get('zh-CN', {}).get('name'), 'Missing Chinese competition name'
+    ids = set()
+    for award in competition['awards']:
+        assert award['id'] not in ids, 'Duplicate certificate ID'
+        ids.add(award['id'])
+        assert award['award'] in ('first', 'second', 'third'), 'Unknown award level'
+        assert all(award.get('translations', {}).get('zh-CN', {}).get(field) for field in ('title', 'team', 'advisors')), 'Missing Chinese award content'
+        for field in ('image', 'thumbnail', 'pdf'):
+            assert (ROOT / award[field]).is_file(), 'Missing certificate asset: ' + award[field]
+
+print(f'PASS: {len(PAGES)} pages, {len(en)} matching bilingual UI keys, stable filter hooks and translated content with valid images.')

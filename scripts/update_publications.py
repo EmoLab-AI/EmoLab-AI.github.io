@@ -3,6 +3,46 @@ import os
 
 publications = []
 
+# ===== 2027 (published online in 2026) =====
+publications.append({
+    "year": 2027,
+    "date": "2026-11-30",
+    "title": "Virtual reality-based cognitive load classification for the elderly using eye-tracking signals",
+    "authors": [
+        "Wenyuan Li",
+        "Menglan Ruan",
+        "Lijun Mao",
+        "Shijie Liu",
+        "Keke Shi",
+        "Liang Li",
+        "Chunfeng Yang",
+        "Yingdan Wang",
+        "Xuejing Zhang",
+        "Yueying Tang",
+        "Yueyue Zhang",
+        "Jianqing Li",
+        "Wentao Xiang",
+        "Bin Liu"
+    ],
+    "venue": "Biomedical Signal Processing and Control, Volume 132, Article 111918",
+    "links": {
+        "paper": "https://doi.org/10.1016/j.bspc.2026.111918",
+        "doi": "https://doi.org/10.1016/j.bspc.2026.111918",
+        "project": "https://github.com/yuanzi13/VR-CLD"
+    },
+    "image": "info/publications/img/vr-cld-eye-tracking.png",
+    "abstract": "This study introduces a virtual reality system integrating four Stroop-inspired tests and synchronized multichannel eye-tracking to classify cognitive load in older adults. The VR-CLD dataset contains 68 participants, including 26 individuals with mild cognitive impairment and 42 healthy controls. A benchmarking comparison found that a temporal convolutional network (TCN) achieved 80.62% accuracy for binary classification and 74.18% for ternary classification under five-fold cross-validation, and 64.96% and 52.48%, respectively, under leave-one-subject-out validation. These results demonstrate the preliminary feasibility of VR-based cognitive load classification for older adults.",
+    "citation": "@article{li2027vrcld, author = {Wenyuan Li and Menglan Ruan and Lijun Mao and Shijie Liu and Keke Shi and Liang Li and Chunfeng Yang and Yingdan Wang and Xuejing Zhang and Yueying Tang and Yueyue Zhang and Jianqing Li and Wentao Xiang and Bin Liu}, title = {Virtual reality-based cognitive load classification for the elderly using eye-tracking signals}, journal = {Biomedical Signal Processing and Control}, volume = {132}, pages = {111918}, year = {2027}, doi = {10.1016/j.bspc.2026.111918}, note = {Available online 30 November 2026}}",
+    "type": "Journal Articles",
+    "description": "A VR-based Stroop testing platform and the VR-CLD eye-tracking dataset support cognitive load classification in older adults. Published online on November 30, 2026; assigned to Volume 132 (2027).",
+    "note": "Journal article",
+    "translations": {
+        "zh-CN": {
+            "abstract": "本研究构建整合四类 Stroop 启发式任务的虚拟现实系统，同步采集多通道眼动信号，用于老年人认知负荷分类。VR-CLD 数据集包含 68 名参与者，其中 26 名为轻度认知障碍者，42 名为健康对照。在多种机器学习方法的比较中，时序卷积网络（TCN）在五折交叉验证下的二分类和三分类准确率分别为 80.62% 和 74.18%，在留一受试者验证下分别为 64.96% 和 52.48%。结果初步验证了利用虚拟现实眼动信号开展老年人认知负荷分类的可行性。"
+        }
+    }
+})
+
 # ===== 2026 =====
 publications.append({
     "year": 2026,

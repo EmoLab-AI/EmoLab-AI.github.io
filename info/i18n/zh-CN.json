@@ -210,5 +210,21 @@
   "page.datasets": "数据集 - CARE Lab",
   "page.projects": "研究项目 - CARE Lab",
   "page.gallery": "实验室相册 - CARE Lab",
-  "page.lab-coding": "科研编程 - CARE Lab"
+  "page.lab-coding": "科研编程 - CARE Lab",
+  "nav.competition": "竞赛获奖",
+  "page.competition": "竞赛获奖 - CARE Lab",
+  "competition.eyebrow": "学生创新 · 团队荣誉",
+  "competition.title": "竞赛获奖",
+  "competition.subtitle": "记录同学们在科研竞赛中的探索、协作与创新成果。",
+  "competition.enlarge": "点击放大",
+  "competition.view": "查看奖状",
+  "competition.openPdf": "查看原始 PDF ↗",
+  "competition.previewLabel": "查看奖状：{title}",
+  "competition.team": "团队成员",
+  "competition.advisors": "指导老师",
+  "competition.award.first": "一等奖",
+  "competition.award.second": "二等奖",
+  "competition.award.third": "三等奖",
+  "competition.empty": "暂无竞赛奖状。",
+  "competition.error": "奖状加载失败，请刷新页面重试。"
 }

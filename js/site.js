@@ -4,6 +4,7 @@
     { href: "publications.html", label: "Publications", page: "publications" },
     { href: "datasets.html", label: "Datasets", page: "datasets" },
     { href: "projects.html", label: "Projects", page: "projects" },
+    { href: "competition.html", label: "Competitions", page: "competition" },
     { href: "gallery.html", label: "Gallery", page: "gallery" },
     { href: "lab-coding.html", label: "Lab Coding", page: "lab-coding" }
 ];

@@ -266,7 +266,7 @@ main {
     outline: 2px solid var(--primary-color);
     outline-offset: 2px;
 }
-@media (max-width: 860px) {
+@media (max-width: 1200px) {
     .language-switch { margin-left: auto; }
     .site-nav__hamburger { order: 3; flex-shrink: 0; }
 }
@@ -585,7 +585,8 @@ main {
 }
 
 /* === Responsive === */
-@media (max-width: 860px) {
+/* Eight navigation items use the drawer on tablet widths as well. */
+@media (max-width: 1200px) {
     .site-nav {
         padding: 8px 18px;
     }
@@ -640,7 +641,9 @@ main {
     .site-nav__links a.is-active {
         background: var(--primary-bg-lighter);
     }
+}
 
+@media (max-width: 860px) {
     .page-section {
         padding: 40px 0;
     }

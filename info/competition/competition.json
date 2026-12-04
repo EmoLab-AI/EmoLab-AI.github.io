@@ -1,0 +1,120 @@
+{
+  "competitions": [
+    {
+      "id": "bme-innovation-2026",
+      "year": 2026,
+      "name": "The 11th National Biomedical Engineering Innovation Design Competition for College Students",
+      "organizer": "Chinese Society of Biomedical Engineering",
+      "dateLabel": "July 2026",
+      "translations": {
+        "zh-CN": {
+          "name": "第十一届全国大学生生物医学工程创新设计竞赛",
+          "organizer": "中国生物医学工程学会",
+          "dateLabel": "2026 年 7 月"
+        }
+      },
+      "awards": [
+        {
+          "id": "a20261313",
+          "award": "first",
+          "certificateNumber": "A20261313",
+          "title": "Multi-granularity EEG Emotion Recognition with Within-subject Ranking Constraints and Cross-subject Alignment",
+          "team": [
+            "Hongbin Chen",
+            "Zhiqi Chen",
+            "Zichen Song",
+            "Shuai Shi"
+          ],
+          "advisors": [
+            "Wentao Xiang",
+            "Jianqing Li"
+          ],
+          "thumbnail": "info/competition/img/certificate-1-thumb.webp",
+          "image": "info/competition/img/certificate-1.jpg",
+          "pdf": "info/competition/基于被试内排序约束与跨被试对齐的多粒度脑电情绪识别项目的获奖证书.pdf",
+          "translations": {
+            "zh-CN": {
+              "title": "基于被试内排序约束与跨被试对齐的多粒度脑电情绪识别",
+              "team": [
+                "陈宏斌",
+                "陈智琪",
+                "宋子晨",
+                "史帅"
+              ],
+              "advisors": [
+                "向文涛",
+                "李建清"
+              ]
+            }
+          }
+        },
+        {
+          "id": "a20261991",
+          "award": "second",
+          "certificateNumber": "A20261991",
+          "title": "Zhijing Cognition: Cognitive Function Assessment for Older Adults Using Virtual Reality Scenarios and Multimodal Data Fusion",
+          "team": [
+            "Zichen Song",
+            "Jinhui Wu",
+            "Changqing Tong",
+            "Shuai Shi"
+          ],
+          "advisors": [
+            "Wentao Xiang",
+            "Bin Liu"
+          ],
+          "thumbnail": "info/competition/img/certificate-2-thumb.webp",
+          "image": "info/competition/img/certificate-2.jpg",
+          "pdf": "info/competition/智境认知证书.pdf",
+          "translations": {
+            "zh-CN": {
+              "title": "智境认知：基于虚拟现实情境与多模态数据融合的老年认知功能评估系统",
+              "team": [
+                "宋子晨",
+                "伍锦辉",
+                "童昶清",
+                "史帅"
+              ],
+              "advisors": [
+                "向文涛",
+                "刘宾"
+              ]
+            }
+          }
+        },
+        {
+          "id": "a20261180",
+          "award": "third",
+          "certificateNumber": "A20261180",
+          "title": "Cross-population EEG Emotion Decoding: A Robust Domain Adaptation Network with Uncertainty-aware Prototypical Contrastive Learning",
+          "team": [
+            "Zhiqi Chen",
+            "Hongbin Chen",
+            "Yuchen Li"
+          ],
+          "advisors": [
+            "Wentao Xiang",
+            "Bin Liu"
+          ],
+          "thumbnail": "info/competition/img/certificate-3-thumb.webp",
+          "image": "info/competition/img/certificate-3.jpg",
+          "pdf": "info/competition/跨群体脑电情绪解码：基于不确定性感知原型对比学习的鲁棒域适应网络项目的获奖证书.pdf",
+          "translations": {
+            "zh-CN": {
+              "title": "跨群体脑电情绪解码：基于不确定性感知原型对比学习的鲁棒域适应网络",
+              "team": [
+                "陈智琪",
+                "陈宏斌",
+                "李宇晨"
+              ],
+              "advisors": [
+                "向文涛",
+                "刘宾"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

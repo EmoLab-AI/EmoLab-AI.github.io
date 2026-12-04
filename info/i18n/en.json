@@ -210,5 +210,21 @@
   "page.datasets": "Datasets - CARE Lab",
   "page.projects": "Projects - CARE Lab",
   "page.gallery": "Gallery - CARE Lab",
-  "page.lab-coding": "Lab Coding - CARE Lab"
+  "page.lab-coding": "Lab Coding - CARE Lab",
+  "nav.competition": "Competitions",
+  "page.competition": "Competitions - CARE Lab",
+  "competition.eyebrow": "Student Innovation",
+  "competition.title": "Competition Awards",
+  "competition.subtitle": "Celebrating student research, teamwork, and innovation through competition achievements.",
+  "competition.enlarge": "Enlarge",
+  "competition.view": "View certificate",
+  "competition.openPdf": "Open original PDF ↗",
+  "competition.previewLabel": "View certificate: {title}",
+  "competition.team": "Team members",
+  "competition.advisors": "Advisors",
+  "competition.award.first": "First Prize",
+  "competition.award.second": "Second Prize",
+  "competition.award.third": "Third Prize",
+  "competition.empty": "Competition certificates will appear here.",
+  "competition.error": "Could not load certificates. Please refresh the page to try again."
 }

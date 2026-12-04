@@ -1,6 +1,6 @@
 # 中英文内容维护
 
-网站的七个页面共用 `js/i18n.js` 和 `info/i18n/en.json`、`info/i18n/zh-CN.json`，无需构建步骤。
+网站的八个页面共用 `js/i18n.js` 和 `info/i18n/en.json`、`info/i18n/zh-CN.json`，无需构建步骤。
 
 ## 语言切换
 
@@ -65,3 +65,11 @@ python -m http.server 8000
 通过本地 HTTP 服务器打开页面，检查中英文切换、移动端菜单、论文搜索、各页筛选和数据申请弹窗。直接通过 `file://` 打开 HTML 无法正常加载 JSON。
 
 此阶段共用页面，不生成独立的中英文 HTML 路径。
+
+## 竞赛获奖页面
+
+`competition.html` 从 `info/competition/competition.json` 读取竞赛和获奖信息。原始奖状 PDF 位于 `info/competition/`，完整预览图片和缩略图位于其 `img/` 子目录。
+
+每个竞赛包含 `name`、`organizer`、`dateLabel`、`year` 和 `awards`。每条奖项包含唯一 `id`、`title`、`award`（`first` / `second` / `third`）、`team`、`advisors`、`certificateNumber`，以及 `thumbnail`、`image` 和 `pdf` 路径。中文竞赛和项目名称、人员名单放在各自的 `translations.zh-CN` 中。奖状原件保留原始文字，不随界面语言变化。
+
+新增奖状时，先从原始 PDF 生成完整比例的 JPG 预览和 WebP 缩略图，再在 JSON 中追加对应记录。原始 PDF 无需改名。执行 `python scripts/check_i18n.py` 可检查双语字段和文件路径。
