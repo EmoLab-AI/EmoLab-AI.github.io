@@ -96,14 +96,14 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     function getAccessLabel(dataset) {
         const hasApplication = (dataset.links || []).some((link) => link.action === "application-modal");
-        const hasDataAction = (dataset.links || []).some((link) => /get data|request|access/i.test(link.label || ""));
+        const hasDataAction = (dataset.links || []).some(isPrimaryLink);
         if (hasApplication) return I18n.label("Application required");
         if (hasDataAction) return I18n.label("Controlled access");
         return I18n.label("Research resource");
     }
 
     function isPrimaryLink(link) {
-        return link.action === "application-modal" || /get data|request|access/i.test(link.label || "");
+        return link.action === "data-access" || link.action === "application-modal" || /get data|request|access/i.test(link.label || "");
     }
 
     function normalizeTarget(link) {

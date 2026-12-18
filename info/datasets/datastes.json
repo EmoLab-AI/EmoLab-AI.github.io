@@ -32,7 +32,8 @@
         {"label": "Sync Samples", "value": "30,592"}
       ],
       "links": [
-        {"label": "Get Data", "url": "https://maitrechen.github.io/meco-page/", "target": "https://maitrechen.github.io/meco-page/"}
+        {"label": "Project page", "url": "https://maitrechen.github.io/meco-page/", "target": "_blank", "action": "data-access"},
+        {"label": "Code and Benchmark", "url": "https://github.com/MaitreChen/MECO/tree/v2", "target": "_blank"}
       ],
       "translations": {
         "zh-CN": {
