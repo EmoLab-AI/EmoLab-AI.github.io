@@ -52,6 +52,14 @@
     background: linear-gradient(135deg, #18222f, var(--primary-color));
 }
 
+.tool-card__icon--oleafly {
+    background: linear-gradient(135deg, #087f87, #155681);
+}
+
+.tool-card__icon--overleaf {
+    background: linear-gradient(135deg, #428825, #206338);
+}
+
 .tool-card h3 {
     margin: 0 0 8px;
     font-size: 1.2rem;
