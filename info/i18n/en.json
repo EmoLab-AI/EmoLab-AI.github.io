@@ -88,6 +88,7 @@
   "lab.jumpconnect": "SSH login",
   "lab.jumppractice": "First run",
   "lab.jumpfaq": "Troubleshooting",
+  "lab.subtitle": "A guide to lab software, remote development and running your first experiment on the server.",
   "lab.start": "Your first lab server session",
   "lab.intro": "Your computer and the server have separate files and Python environments. Choose one of these two ways to work. In both cases, run the experiment in a terminal on the server.",
   "lab.local": "Edit locally",

@@ -88,6 +88,7 @@
   "lab.jumpconnect": "SSH 登录",
   "lab.jumppractice": "首次运行",
   "lab.jumpfaq": "常见问题",
+  "lab.subtitle": "了解实验室常用工具，学习远程开发，在服务器上运行第一个实验。",
   "lab.start": "第一次使用实验室服务器",
   "lab.intro": "本机和服务器各有自己的文件和 Python 环境。下面两种方式任选一种，最后都在服务器终端里运行实验。",
   "lab.local": "在本机写代码",

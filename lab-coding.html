@@ -8,7 +8,7 @@
     <title data-i18n="page.lab-coding">Lab Coding - CARE Lab</title>
     <link rel="icon" href="logo.png" type="image/png">
     <link rel="stylesheet" href="css/common.css?v=20261204">
-    <link rel="stylesheet" href="css/lab.css?v=server-guide-2">
+    <link rel="stylesheet" href="css/lab.css?v=server-guide-3">
 </head>
 <body data-page="lab-coding">
     <div data-site-nav></div>
@@ -16,37 +16,34 @@
     <main>
         <section class="page-section server-start">
             <div class="container">
-                <header class="server-hero">
-                    <div>
-                        <div class="server-kicker" aria-hidden="true">&gt;_ &nbsp; LAB CODING</div>
-                        <h1 class="page-title" data-i18n="lab.start">Your first lab server session</h1>
-                        <p class="page-subtitle" data-i18n="lab.intro">Your computer and the server have separate files and Python environments. Choose one of these two ways to work. In both cases, run the experiment in a terminal on the server.</p>
-                    </div>
-                    <img src="css/lab-server.svg" width="510" height="290" alt="">
-                </header>
-                <div class="server-jumps">
-                    <a href="#tools"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span data-i18n="lab.jumptools">Tools</span></a>
-                    <a href="#connect"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3zM7 9l3 3-3 3m6 0h4"/></svg><span data-i18n="lab.jumpconnect">SSH login</span></a>
-                    <a href="#practice"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16l14-8z"/></svg><span data-i18n="lab.jumppractice">First run</span></a>
-                    <a href="#network"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2c-6 6-6 14 0 20 6-6 6-14 0-20"/></svg><span data-i18n="lab.jumpnetwork">VPN &amp; downloads</span></a>
-                    <a href="#faq"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M9 9a3 3 0 1 1 4 3c-1 .4-1 1-1 2m0 3h.01"/></svg><span data-i18n="lab.jumpfaq">Troubleshooting</span></a>
+                <h1 class="page-title" data-i18n="nav.lab-coding">Lab Coding</h1>
+                <p class="page-subtitle" data-i18n="lab.subtitle">A guide to lab software, remote development and running your first experiment on the server.</p>
+                <div class="filter-bar server-jumps">
+                    <a class="filter-btn" href="#tools" data-i18n="lab.jumptools">Tools</a>
+                    <a class="filter-btn" href="#connect" data-i18n="lab.jumpconnect">SSH login</a>
+                    <a class="filter-btn" href="#practice" data-i18n="lab.jumppractice">First run</a>
+                    <a class="filter-btn" href="#network" data-i18n="lab.jumpnetwork">VPN &amp; downloads</a>
+                    <a class="filter-btn" href="#faq" data-i18n="lab.jumpfaq">Troubleshooting</a>
                 </div>
-                <div class="server-routes">
+
+                <h2 class="guide-title" data-i18n="lab.start">Your first lab server session</h2>
+                <p class="guide-intro" data-i18n="lab.intro">Your computer and the server have separate files and Python environments. Choose one of these two ways to work. In both cases, run the experiment in a terminal on the server.</p>
+                <div class="card server-routes">
                     <article>
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v12H4zM2 20h20M10 9l-2 2 2 2m4-4 2 2-2 2"/></svg>
-                        <h2 data-i18n="lab.local">Edit locally</h2>
+                        <h3 data-i18n="lab.local">Edit locally</h3>
                         <p data-i18n="lab.localHelp">Save your project in PyCharm or VS Code on your computer. Upload the files again after each local edit.</p>
                     </article>
                     <strong><span>WinSCP · SFTP</span></strong>
                     <article>
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v12H3zM12 16v4m-4 0h8M7 8l2 2-2 2m5 0h4"/></svg>
-                        <h2 data-i18n="lab.remote">Edit remotely</h2>
+                        <h3 data-i18n="lab.remote">Edit remotely</h3>
                         <p data-i18n="lab.remoteHelp">Open a server folder in VS Code via Remote - SSH. Saving changes the remote file directly. Upload local datasets separately.</p>
                     </article>
                     <strong><span>Remote - SSH</span></strong>
                     <article class="server-target">
-                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v7H3zM3 14h18v7H3zM7 6.5h.2M7 17.5h.2M12 6.5h5m-5 11h5"/></svg>
-                        <h2 data-i18n="lab.run">Run on the server</h2>
+                        <img src="css/lab-server.svg" width="510" height="290" alt="">
+                        <h3 data-i18n="lab.run">Run on the server</h3>
                         <p data-i18n="lab.runHelp">Open a remote terminal, select the project environment and run the script. Logs and model weights stay on the server until you download them.</p>
                     </article>
                 </div>
@@ -55,14 +52,14 @@
         </section>
 
         <!-- Tools Section -->
-        <section class="page-section section-surface">
+        <section class="page-section">
             <div class="container">
-                <h2 id="tools" class="page-title" data-i18n="lab.tools">Essential Tools</h2>
-                <p class="page-subtitle" data-i18n="lab.toolsSubtitle">Tools for software development, file transfer, remote access, and academic writing.</p>
+                <h2 id="tools" class="guide-title" data-i18n="lab.tools">Essential Tools</h2>
+                <p class="guide-intro" data-i18n="lab.toolsSubtitle">Tools for software development, file transfer, remote access, and academic writing.</p>
 
                 <div class="tools-grid">
                     <!-- VS Code -->
-                    <div class="tool-card">
+                    <div class="card tool-card">
                         <div class="tool-card__icon tool-card__icon--vscode">VS</div>
                         <h3>Visual Studio Code</h3>
                         <p data-i18n="lab.vscode">For compatibility with the lab servers, use VS Code below 1.100 (1.96 is linked below). Install a compatible version of Microsoft’s Remote - SSH extension.</p>
@@ -75,7 +72,7 @@
                     </div>
 
                     <!-- PyCharm -->
-                    <div class="tool-card">
+                    <div class="card tool-card">
                         <div class="tool-card__icon tool-card__icon--pycharm">PC</div>
                         <h3>PyCharm</h3>
                         <p data-i18n="lab.pycharm">Professional Python IDE with excellent debugging, testing, and remote interpreter support. Ideal for Python-heavy research projects and deep learning workflows.</p>
@@ -90,7 +87,7 @@
                     </div>
 
                     <!-- WinSCP -->
-                    <div class="tool-card">
+                    <div class="card tool-card">
                         <div class="tool-card__icon tool-card__icon--winscp">WS</div>
                         <h3>WinSCP</h3>
                         <p data-i18n="lab.winscp">Reliable file transfer client for uploading code and datasets to remote servers via SFTP/SCP. Provides a familiar Explorer-like interface for managing remote files.</p>
@@ -105,7 +102,7 @@
                     </div>
 
                     <!-- SSH -->
-                    <div class="tool-card">
+                    <div class="card tool-card">
                         <div class="tool-card__icon tool-card__icon--ssh">&gt;_</div>
                         <h3 data-i18n="lab.sshTitle">SSH Connection</h3>
                         <p data-i18n="lab.ssh">Secure shell access to lab servers for running code, managing environments, and executing experiments. Can be used via VS Code terminal or standalone SSH clients.</p>
@@ -118,7 +115,7 @@
                     </div>
 
                     <!-- Oleafly -->
-                    <div class="tool-card">
+                    <div class="card tool-card">
                         <div class="tool-card__icon tool-card__icon--oleafly" aria-hidden="true">OF</div>
                         <h3>Oleafly</h3>
                         <p data-i18n="lab.oleafly">Write in LaTeX, Typst, or Markdown with this open-source editor. Insert references from Zotero and annotate the compiled PDF as you review your draft.</p>
@@ -131,7 +128,7 @@
                     </div>
 
                     <!-- Overleaf -->
-                    <div class="tool-card">
+                    <div class="card tool-card">
                         <div class="tool-card__icon tool-card__icon--overleaf" aria-hidden="true">OL</div>
                         <h3>Overleaf</h3>
                         <p data-i18n="lab.overleaf">Start a paper from a journal template and edit it with coauthors in real time. Overleaf compiles LaTeX in your browser without a local TeX installation.</p>
@@ -149,10 +146,10 @@
         <!-- SSH Guide -->
         <section class="page-section">
             <div class="container">
-                <h2 id="connect" class="page-title" data-i18n="lab.guide">SSH Connection Guide</h2>
-                <p class="page-subtitle" data-i18n="lab.guideSubtitle">Replace username and server-ip with your own login and the address supplied by the lab. On first connection, confirm the host fingerprint with the administrator before accepting it.</p>
+                <h2 id="connect" class="guide-title" data-i18n="lab.guide">SSH Connection Guide</h2>
+                <p class="guide-intro" data-i18n="lab.guideSubtitle">Replace username and server-ip with your own login and the address supplied by the lab. On first connection, confirm the host fingerprint with the administrator before accepting it.</p>
 
-                <div class="ssh-guide">
+                <div class="card ssh-guide">
                     <h3 data-i18n="lab.method1">Method 1: VS Code Remote-SSH (Recommended)</h3>
                     <p class="ssh-guide__help" data-i18n="lab.method1Help">
                         The most convenient approach — edit server files directly in VS Code with full IDE support.
@@ -180,11 +177,11 @@
             </div>
         </section>
 
-        <section class="page-section section-surface">
+        <section class="page-section">
             <div class="container server-lesson">
-                <h2 id="practice" class="page-title" data-i18n="lab.practice">First run: check where Python runs</h2>
-                <p class="page-subtitle" data-i18n="lab.practiceIntro">Use a small script before transferring a dataset. This exercise needs Python 3 but no GPU or additional packages.</p>
-                <ol>
+                <h2 id="practice" class="guide-title" data-i18n="lab.practice">First run: check where Python runs</h2>
+                <p class="guide-intro" data-i18n="lab.practiceIntro">Use a small script before transferring a dataset. This exercise needs Python 3 but no GPU or additional packages.</p>
+                <ol class="card practice-steps">
                     <li>
                         <h3 data-i18n="lab.file">Create hello.py</h3>
                         <p data-i18n="lab.fileHelp">In your assigned working directory, create a folder named first-run. In a remote VS Code window, create hello.py there. If you prefer a local editor, save the file on your computer first.</p>
@@ -224,13 +221,13 @@ cat result.txt</code></pre>
         <!-- Off-Campus Access & Network -->
         <section class="page-section">
             <div class="container">
-                <h2 id="network" class="page-title" data-i18n="lab.network">Off-Campus Access & Network Notes</h2>
-                <p class="page-subtitle" data-i18n="lab.networkSubtitle">How to access lab servers from outside the campus network, and important network constraints to be aware of.</p>
+                <h2 id="network" class="guide-title" data-i18n="lab.network">Off-Campus Access & Network Notes</h2>
+                <p class="guide-intro" data-i18n="lab.networkSubtitle">How to access lab servers from outside the campus network, and important network constraints to be aware of.</p>
 
                 <!-- VPN Guide -->
                 <div class="offcampus-grid">
                     <!-- VPN Setup -->
-                    <div class="tool-card">
+                    <div class="card tool-card">
                         <div class="tool-card__icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v7c0 5 5 9 8 10 3-1 8-5 8-10V5zM8 12l3 3 5-6"/></svg></div>
                         <h3 data-i18n="lab.vpn">School VPN Access</h3>
                         <p><span data-i18n="lab.vpnBefore">To access lab servers from off campus, you must first connect to the</span> <strong data-i18n="lab.vpnName">NJMU campus VPN</strong><span data-i18n="lab.vpnAfter">. This gives you an internal IP so you can SSH into lab machines.</span></p>
@@ -249,7 +246,7 @@ cat result.txt</code></pre>
                     </div>
 
                     <!-- Network Constraints -->
-                    <div class="tool-card">
+                    <div class="card tool-card">
                         <div class="tool-card__icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2c-6 6-6 14 0 20 6-6 6-14 0-20"/></svg></div>
                         <h3 data-i18n="lab.constraints">Server Network Constraints</h3>
                         <p><span data-i18n="lab.constraintsBefore">Lab servers</span> <strong data-i18n="lab.constraintsStrong">cannot access foreign networks directly</strong><span data-i18n="lab.constraintsAfter">.
@@ -264,7 +261,7 @@ cat result.txt</code></pre>
                 </div>
 
                 <!-- Mirror & Workaround Guide -->
-                <div class="ssh-guide ssh-guide--no-top">
+                <div class="card ssh-guide">
                     <h3 data-i18n="lab.mirrors">Workarounds & Mirror Configuration</h3>
                     <p class="ssh-guide__help--top" data-i18n="lab.mirrorsHelp">If SSH works but downloads time out, the problem may be the server’s outbound connection. Choose a method below for the files you need.</p>
 
@@ -300,13 +297,13 @@ cat result.txt</code></pre>
             </div>
         </section>
 
-        <section class="page-section section-surface">
+        <section class="page-section">
             <div class="container server-lesson">
-                <h2 id="faq" class="page-title" data-i18n="lab.faq">Troubleshooting</h2>
-                <details><summary data-i18n="lab.timeoutQ">SSH: Connection timed out</summary><p data-i18n="lab.timeoutA">Off campus, check that the campus VPN client is connected. Verify the server address and port. If the terminal also times out, ask the administrator whether the server is available.</p></details>
-                <details><summary data-i18n="lab.deniedQ">SSH: Permission denied</summary><p data-i18n="lab.deniedA">Check the username and whether your account uses a password or a key. If terminal login works, check that VS Code uses the same SSH host and identity.</p></details>
-                <details><summary data-i18n="lab.missingQ">File not found or old output</summary><p data-i18n="lab.missingA">Use pwd and ls -l in the remote terminal. Compare the folder with the WinSCP destination. Check capitalization and upload any locally edited files again.</p></details>
-                <details><summary data-i18n="lab.moduleQ">Python: ModuleNotFoundError</summary><p data-i18n="lab.moduleA">Packages installed on your laptop are not installed on the server. Activate the project environment, then compare python -m pip --version with the Python interpreter selected in the remote VS Code window.</p></details>
+                <h2 id="faq" class="guide-title" data-i18n="lab.faq">Troubleshooting</h2>
+                <details class="card"><summary data-i18n="lab.timeoutQ">SSH: Connection timed out</summary><p data-i18n="lab.timeoutA">Off campus, check that the campus VPN client is connected. Verify the server address and port. If the terminal also times out, ask the administrator whether the server is available.</p></details>
+                <details class="card"><summary data-i18n="lab.deniedQ">SSH: Permission denied</summary><p data-i18n="lab.deniedA">Check the username and whether your account uses a password or a key. If terminal login works, check that VS Code uses the same SSH host and identity.</p></details>
+                <details class="card"><summary data-i18n="lab.missingQ">File not found or old output</summary><p data-i18n="lab.missingA">Use pwd and ls -l in the remote terminal. Compare the folder with the WinSCP destination. Check capitalization and upload any locally edited files again.</p></details>
+                <details class="card"><summary data-i18n="lab.moduleQ">Python: ModuleNotFoundError</summary><p data-i18n="lab.moduleA">Packages installed on your laptop are not installed on the server. Activate the project environment, then compare python -m pip --version with the Python interpreter selected in the remote VS Code window.</p></details>
             </div>
         </section>
     </main>
